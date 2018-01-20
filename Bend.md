@@ -1,5 +1,4 @@
-# Bend
-## A modern text editor for Windows
+# A modern text editor for Windows
  ![](https://github.com/sushanthr/bend/blob/master/Readme/Home_S1.jpg)
 
 ## Bend is a modern text editor
@@ -7,6 +6,7 @@ Bend is an editor that aims to be elegant, clean and a pleasure to work in. It e
 
 ## Lightning fast
  ![](https://github.com/sushanthr/bend/blob/master/Readme/Home_S2.jpg)
+
 Using a technique called virtualized display, Bend holds in memory just the lines you see on screen. When opening large files processing the lines not on screen is offloaded to a separate thread. Bend is faster than notepad at opening large files. 
 
 ## Tabs
@@ -14,10 +14,12 @@ Like every good editor Bend has tabs but it doesn't stop there, Bend supports te
 
 ##Settings
  ![](https://github.com/sushanthr/bend/blob/master/Readme/Home_S3.jpg)
+
 Knobs and buttons you can tweak to your taste. Choose a Theme, color Bend dark or Turn off line numbering. Everything you need is neatly hidden away behind the Bend logo. 
 
 ## Search
  ![](https://github.com/sushanthr/bend/blob/master/Readme/Home_S4.jpg)
+
 Find on page is easy to reach on the top right. Ctrl + H brings up the Find & Replace dialog where you can do advanced Regex Search and Replacement. If you already know where to go - Ctrl + G brings up the goto line number dialog. Find on page is fluid, asynchronous and never makes you wait for Bend to catch up. 
 
 ## Misc
